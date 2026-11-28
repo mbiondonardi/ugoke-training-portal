@@ -8,8 +8,8 @@ dist/
 dist-ssr/
 .netlify/
 
-# Local runtime data
-data/
+# Local runtime data (root folder only, not src/data/)
+/data/
 
 # Logs
 npm-debug.log*
