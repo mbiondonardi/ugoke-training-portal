@@ -2,6 +2,8 @@
 
 Portal web interactivo y accesible diseñado para capacitar a los pacientes de **Ugoke Kinesiología** en el uso autónomo y seguro de su plataforma de rehabilitación domiciliaria ([ugoke.com.ar](https://ugoke.com.ar/login)).
 
+> **Demo en vivo:** [https://mbiondonardi.github.io/ugoke-training-portal/](https://mbiondonardi.github.io/ugoke-training-portal/)
+
 ## Qué problema resuelve
 
 Muchos pacientes en rehabilitación —especialmente adultos mayores o personas con baja experiencia digital— abandonan sus rutinas domiciliarias por fricción al iniciar sesión, dudas sobre cómo leer series y descansos, falta de acceso sin conexión o incertidumbre sobre a quién contactar ante dolor agudo.
